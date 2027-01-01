@@ -27,3 +27,7 @@ No build process, external dependencies, paid backend, API keys or database requ
 Project statuses, notes, coordinates, materials and shulker boxes are saved in the browser's localStorage after saving a project or toggling completion. They do not get committed into the public repository. Notes and shulker records are local to one browser/profile and site origin. They do not synchronise automatically across devices. Use Backup to export JSON and Import to restore it on another device or after clearing browser storage. Import replaces existing data after confirmation. Keep a backup before switching from a local file to GitHub Pages.
 
 The initial checklist reflects the latest reported state; unconfirmed projects stay planned or in progress. You can edit any project and add or remove items. The advancement checklist is a roadmap, not a live connection to your Minecraft save.
+
+## Development roadmap
+
+See [the development roadmap issue](https://github.com/adampaulsackfield/minecraft-world-tracker/issues/1) for planned improvements: structured coordinates, material tracking, cloud synchronisation and a private API, read-only world-save inventory and advancement scanning, and an optional live Fabric integration. These are planned features rather than currently available functionality.
